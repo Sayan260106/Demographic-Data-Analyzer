@@ -1,0 +1,23 @@
+from demographic_data_analyzer import (race_col, avg_men_age, bachelors_percentage, adv_edu_more_50k, non_adv_edu_more_50k, min_work_hours, min_work_hours_more_50k, country_highest_earning, top_occupation_india)
+
+def main():
+    print("Race Count:")
+    race_col()
+    print("\nAverage Age of Men:")
+    avg_men_age()
+    print("\nPercentage with Bachelors Degrees:")
+    bachelors_percentage()
+    print("\nPercentage with Advanced Education making >50K:")
+    adv_edu_more_50k()
+    print("\nPercentage without Advanced Education making >50K:")
+    non_adv_edu_more_50k()
+    print("\nMinimum Work Hours per Week:")
+    min_work_hours()
+    print("\nPercentage of Minimum Work Hours Workers making >50K:")
+    min_work_hours_more_50k()
+    print("\nCountry with Highest Percentage of >50K Earners:")
+    country_highest_earning()
+    print("\nTop Occupation in India for >50K Earners:")
+    top_occupation_india()
+if __name__ == "__main__":
+    main()
